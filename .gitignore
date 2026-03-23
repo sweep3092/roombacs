@@ -147,6 +147,13 @@ csx/
 # Windows Store app package directory
 AppPackages/
 
+# Modern Visual Studio
+.vs/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+
 # Others
 sql/
 *.Cache
